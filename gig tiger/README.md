@@ -70,7 +70,7 @@ Space Invaders palmare · Mr. Bullfrog · Playmaker / Playmaker Football · 2 in
 ### In arrivo (11)
 | Titolo | Sito | Prezzo |
 |---|---|---|
-| Monaco GP (formato da verificare) | Vinted | 29 € |
+| Monaco GP | Vinted | 29 € |
 | Sub Wars | Vinted | 20 € |
 | Super Sprint | Vinted | 20 € |
 | Kings of the Beach – secondo acquisto | Vinted | 20 € |
