@@ -84,7 +84,7 @@ Space Invaders palmare · Mr. Bullfrog · Playmaker / Playmaker Football · 2 in
 - Kings of the Beach (primo, Vinted): non funzionante, reso.
 
 ### Arrivati di recente (tutti funzionanti salvo nota)
-Altered Beast, James Bond Jr., Spider-Man (1991), Batman (1989), Batman Returns (14/12, funzionamento da confermare), Power Rangers (24/11), Tennis (24/11), The Incredible Crash Dummies (24/11), Captain Planet (24/11, dati acquisto da registrare), Jurassic Park, Hang-On, Space Jam, Golden Axe, Double Dragon, After Burner (tasti puliti), Terminator, Strider (tasti puliti con alcol), Addams Family, Rocketeer (Subito), Star Trek TNG, Guerrilla War, Gauntlet, Virtua Fighter, Tecmo Bowl, Hook, Batman Forever, Street Fighter 2010, Flash, Speed Boat, Dick Tracy, Monster Jam (Shaq Attaq), Paperboy 2, Hard Drivin', Michael Jordan in Flight, American Gladiators.
+Altered Beast, James Bond Jr., Spider-Man (1991), Batman (1989), Batman Returns (arrivati 14/12), Power Rangers (24/11), Tennis (24/11), The Incredible Crash Dummies (24/11), Captain Planet (24/11, dati acquisto da registrare), Jurassic Park, Hang-On, Space Jam, Golden Axe, Double Dragon, After Burner (tasti puliti), Terminator, Strider (tasti puliti con alcol), Addams Family, Rocketeer (Subito), Star Trek TNG, Guerrilla War, Gauntlet, Virtua Fighter, Tecmo Bowl, Hook, Batman Forever, Street Fighter 2010, Flash, Speed Boat, Dick Tracy, Monster Jam (Shaq Attaq), Paperboy 2, Hard Drivin', Michael Jordan in Flight, American Gladiators.
 Mega Man 2: tenuto a 10 € con contatti LCD ossidati (schermo parziale).
 
 ---
