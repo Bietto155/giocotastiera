@@ -1,7 +1,7 @@
 # Collezione Tiger Electronics / GIG – LCD palmari
 
 Progetto di gestione di una collezione di giochi LCD vintage **Tiger Electronics** (in Italia importati e distribuiti da **GIG**), anni '80–'90.
-Stato aggiornato al **24/11/2026**.
+Stato aggiornato al **14/12/2026**.
 
 ---
 
@@ -45,13 +45,13 @@ La ricerca automatica settimanale (sabato) è stata **disattivata il 19/11/2026*
 
 ---
 
-## 3. Titoli cercati (focus) – 29
+## 3. Titoli cercati (focus) – 27
 
-**P1 (21)**
-Ninja · Ninja Fighter · Hi Rev Racer (formato da verificare) · Stock Car Racing / Super Speedway · Dinosaurs! · Rampage · Out Run (non F1) · Super Sprint (nel volantino GIG forse "Sprint Racing") · World Games · Marble Madness (volantino GIG: "Marble Maze") · WWF Superstars (solo palmare) · Ritorno al Futuro (solo entro 50 €) · Snake's Revenge · Vindicators · World Championship Wrestling · Tiger Racing (1991) · Pit-Fighter · Battletoads · Streets of Rage · Super Double Dragon (confermato palmare Tiger 1993) · Al Unser Jr. Turbo Racing (volantino GIG: "Turbo Racing")
+**P1 (20)**
+Ninja · Ninja Fighter · Hi Rev Racer (formato da verificare) · Stock Car Racing / Super Speedway · Dinosaurs! · Rampage · Out Run (non F1) · World Games · Marble Madness (volantino GIG: "Marble Maze") · WWF Superstars (solo palmare) · Ritorno al Futuro (solo entro 50 €) · Snake's Revenge · Vindicators · World Championship Wrestling · Tiger Racing (1991) · Pit-Fighter · Battletoads · Streets of Rage · Super Double Dragon (confermato palmare Tiger 1993) · Al Unser Jr. Turbo Racing (volantino GIG: "Turbo Racing")
 
-**P2 (8)**
-Jordan vs Bird · Police Academy · Beetlejuice · Kings of the Beach · Swamp Thing · Silver Surfer · Home Alone 2 · Wayne's World
+**P2 (7)**
+Jordan vs Bird · Police Academy · Beetlejuice · Swamp Thing · Silver Surfer · Home Alone 2 · Wayne's World
 
 **Esclusi dopo verifica**
 - Space Harrier II: non risulta come palmare (né su Handheld Museum); il pezzo posseduto è Space Harrier.
@@ -67,9 +67,13 @@ Space Invaders palmare · Mr. Bullfrog · Playmaker / Playmaker Football · 2 in
 
 ## 4. Acquisti recenti (ottobre–novembre 2026)
 
-### In arrivo (8)
+### In arrivo (11)
 | Titolo | Sito | Prezzo |
 |---|---|---|
+| Monaco GP (formato da verificare) | Vinted | 29 € |
+| Sub Wars | Vinted | 20 € |
+| Super Sprint | Vinted | 20 € |
+| Kings of the Beach – secondo acquisto | Vinted | 20 € |
 | Basketball | Vinted | 20 € |
 | Altered Beast | Vinted | 35 € |
 | Soccer | Vinted | 17 € |
@@ -77,12 +81,12 @@ Space Invaders palmare · Mr. Bullfrog · Playmaker / Playmaker Football · 2 in
 | Spider-Man (1991, Hobgoblin) | Vinted | 30 € |
 | Batman (1989) | eBay | 23 € |
 | Batman Returns (Batman, il ritorno) | Vinted | 25 € |
-| X-Men (Wolverine/Magneto) – secondo acquisto | Vinted | 26 € |
 
 ### Resi in corso / chiusi
 - Rocketeer (Vinted): contraffatto, reso.
 - X-Men (primo, Vinted 25 €): schermo guasto, reso.
-- Kings of the Beach (Vinted): non funzionante, reso richiesto.
+- X-Men (secondo, Vinted 26 €): arrivato e restituito (01/12).
+- Kings of the Beach (primo, Vinted): non funzionante, reso.
 
 ### Arrivati di recente (tutti funzionanti salvo nota)
 Power Rangers (24/11), Tennis (24/11), The Incredible Crash Dummies (24/11), Captain Planet (24/11, dati acquisto da registrare), Jurassic Park, Hang-On, Space Jam, Golden Axe, Double Dragon, After Burner (tasti puliti), Terminator, Strider (tasti puliti con alcol), Addams Family, Rocketeer (Subito), Star Trek TNG, Guerrilla War, Gauntlet, Virtua Fighter, Tecmo Bowl, Hook, Batman Forever, Street Fighter 2010, Flash, Speed Boat, Dick Tracy, Monster Jam (Shaq Attaq), Paperboy 2, Hard Drivin', Michael Jordan in Flight, American Gladiators.
