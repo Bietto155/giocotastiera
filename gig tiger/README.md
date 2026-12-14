@@ -67,7 +67,7 @@ Space Invaders palmare · Mr. Bullfrog · Playmaker / Playmaker Football · 2 in
 
 ## 4. Acquisti recenti (ottobre–novembre 2026)
 
-### In arrivo (11)
+### In arrivo (6)
 | Titolo | Sito | Prezzo |
 |---|---|---|
 | Super Monaco GP | Vinted | 29 € |
@@ -75,12 +75,7 @@ Space Invaders palmare · Mr. Bullfrog · Playmaker / Playmaker Football · 2 in
 | Super Sprint | Vinted | 20 € |
 | Kings of the Beach – secondo acquisto | Vinted | 20 € |
 | Basketball | Vinted | 20 € |
-| Altered Beast | Vinted | 35 € |
 | Soccer | Vinted | 17 € |
-| James Bond Jr. | eBay | 30 € |
-| Spider-Man (1991, Hobgoblin) | Vinted | 30 € |
-| Batman (1989) | eBay | 23 € |
-| Batman Returns (Batman, il ritorno) | Vinted | 25 € |
 
 ### Resi in corso / chiusi
 - Rocketeer (Vinted): contraffatto, reso.
@@ -89,7 +84,7 @@ Space Invaders palmare · Mr. Bullfrog · Playmaker / Playmaker Football · 2 in
 - Kings of the Beach (primo, Vinted): non funzionante, reso.
 
 ### Arrivati di recente (tutti funzionanti salvo nota)
-Power Rangers (24/11), Tennis (24/11), The Incredible Crash Dummies (24/11), Captain Planet (24/11, dati acquisto da registrare), Jurassic Park, Hang-On, Space Jam, Golden Axe, Double Dragon, After Burner (tasti puliti), Terminator, Strider (tasti puliti con alcol), Addams Family, Rocketeer (Subito), Star Trek TNG, Guerrilla War, Gauntlet, Virtua Fighter, Tecmo Bowl, Hook, Batman Forever, Street Fighter 2010, Flash, Speed Boat, Dick Tracy, Monster Jam (Shaq Attaq), Paperboy 2, Hard Drivin', Michael Jordan in Flight, American Gladiators.
+Altered Beast, James Bond Jr., Spider-Man (1991), Batman (1989), Batman Returns (14/12, funzionamento da confermare), Power Rangers (24/11), Tennis (24/11), The Incredible Crash Dummies (24/11), Captain Planet (24/11, dati acquisto da registrare), Jurassic Park, Hang-On, Space Jam, Golden Axe, Double Dragon, After Burner (tasti puliti), Terminator, Strider (tasti puliti con alcol), Addams Family, Rocketeer (Subito), Star Trek TNG, Guerrilla War, Gauntlet, Virtua Fighter, Tecmo Bowl, Hook, Batman Forever, Street Fighter 2010, Flash, Speed Boat, Dick Tracy, Monster Jam (Shaq Attaq), Paperboy 2, Hard Drivin', Michael Jordan in Flight, American Gladiators.
 Mega Man 2: tenuto a 10 € con contatti LCD ossidati (schermo parziale).
 
 ---
